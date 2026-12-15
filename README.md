@@ -8,9 +8,14 @@ For my bachelor's project, I compared segmentation models using mean
 intersection over union and separate Dice scores for the tumour core,
 oedema and enhancing tumour.
 
-The clearest example is on page 25. Attention U-Net scored 0.0704 on
-enhancing tumour, while U-Net with a ResNet50 encoder scored 0.7590.
-Overall accuracy hid that gap.
+Page 25 illustrates the gap. Despite high overall accuracy, Attention
+U-Net scored just 0.0704 on the enhancing tumour region.
+
+[Explore the original training notebooks](https://github.com/soyelshyngys/Brain-Tumor-Segmentation-Research)
+to inspect the masks and the saved validation output. One label differs
+between the two records. Page 25 attributes the 0.7590 enhancing tumour
+score to ResNet50 U-Net. In the saved notebooks that value appears in the
+DeepLabV3+ run. The PDF preserves the report as submitted.
 
 ## Where to look
 
